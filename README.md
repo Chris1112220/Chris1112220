@@ -2,7 +2,7 @@
 
 **UiPath RPA developer and AI workflow builder in Philadelphia.**
 
-I'm an automation accountant at Drexel University who builds bots. I've put 10+ production UiPath bots into service, running unattended so a whole finance department can use them. Together they save 5,000+ hours (~$200K) a year. The biggest, an ACH document-intake bot, saves 4,300+ hours (~$156K) a year across 20 staff accountants. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
+I'm an automation accountant at a large university who builds bots. I've put 10+ production UiPath bots into service, running unattended so a whole finance department can use them. Together they save 5,000+ hours (~$200K) a year. The biggest, an ACH document-intake bot, saves 4,300+ hours (~$156K) a year across 20 staff accountants. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
 
 🎯 **Open to:** UiPath / RPA Developer and Agentic Automation roles.
 
@@ -45,7 +45,7 @@ I'm an automation accountant at Drexel University who builds bots. I've put 10+ 
 
 ## Education
 
-- **Drexel University:** Graduate Certificate, Computer Science (2023–2024)
+- **A large university:** Graduate Certificate, Computer Science (2023–2024)
 - **Temple University:** BBA, Finance (2007–2012)
 
 ## Currently learning
