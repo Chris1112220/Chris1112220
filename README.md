@@ -30,6 +30,7 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 | [**email-triage-agent**](https://github.com/Chris1112220/email-triage-agent) | LangGraph + Gemini agent that reads Gmail, classifies each email, and drafts a reply when one is needed. A keyword-rule fallback kicks in if the models fail, and it never sends anything without a human. Evals improved from 60% to 100% after the category definitions were tightened. FastAPI endpoint, pytest tests, and GitHub Actions CI on every push. | LangGraph, Google Gemini, Gmail API, FastAPI, pytest, GitHub Actions |
 | [**invoice-extraction-n8n**](https://github.com/Chris1112220/invoice-extraction-n8n) | Accounts-payable intake for small firms. Drop a PDF invoice in Google Drive and an LLM extracts the fields, code reconciles the totals, a Google Sheet logs it, the file is renamed, and anything off is flagged *Needs Review* and emailed to a person. Fails over to backup models if one errors; passes 5/5 test invoices, including edge cases. | n8n, Google Gemini, Drive / Sheets / Gmail APIs, JavaScript, Python |
 | [**ChrisDev-Portfolio**](https://github.com/Chris1112220/ChrisDev-Portfolio) | My portfolio site, with every project kept in one data file and filterable by type ([live site](https://chris-dev-portfolio-one.vercel.app)). | React, React Router, Tailwind CSS, Vercel |
+| [**muay-thai-sessions**](https://github.com/Chris1112220/muay-thai-sessions) | A free website that builds a Muay Thai session from YouTube videos to fit the time you have ([live site](https://luckymuaythai.vercel.app)). | TypeScript, Next.js, React, Upstash Redis, Vercel, YouTube Data API, Vitest |
 
 ## Impact (production UiPath bots)
 
@@ -52,6 +53,7 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 - **UiPath Agentic:** combining AI agents with RPA robots
 - **ADP:** preparing for the UiPath Automation Developer Professional (ADPv1) certification
+- **Power Automate:** Microsoft Applied Skills certificate
 
 ## Connect
 
