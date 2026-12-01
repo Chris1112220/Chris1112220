@@ -46,8 +46,8 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 ## Education
 
-- **A large university:** Graduate Certificate, Computer Science (2023-2024)
-- **Temple University:** BBA, Finance (2007–2012)
+- **A large university:** Graduate Certificate, Computer Science (2023 to 2024)
+- **Temple University:** BBA, Finance (2007 to 2012)
 
 ## Currently learning
 
