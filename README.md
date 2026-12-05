@@ -50,9 +50,9 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 ## Currently learning
 
-- **UiPath Agentic:** combining AI agents with RPA robots
-- **ADP:** preparing for the UiPath Automation Developer Professional (ADPv1) certification
-- **Power Automate:** Microsoft Applied Skills certificate
+- **UiPath Agentic:** agentic automation and AI agents in UiPath
+- **ADP:** payroll and HR data automation
+- **Power Automate:** Microsoft flow automation
 
 ## Connect
 
