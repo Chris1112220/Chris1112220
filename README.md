@@ -1,14 +1,14 @@
 # Hi, I'm Chris Roberts
 
-**UiPath RPA developer and AI workflow builder in Philadelphia.**
+**RPA & AI Automation Developer in Philadelphia.**
 
-I'm an automation accountant at a large university who builds bots. I've put 10+ UiPath bots into service, running unattended so a whole finance department can use them. Together they process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
+I'm an automation accountant at a large university who builds bots. I've put 10+ UiPath bots into production so a whole finance department can use them. Together they process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
 
 🎯 **Open to:** UiPath / RPA Developer and Agentic Automation roles.
 
 ## What I build
 
-- **Unattended finance bots in UiPath:** journal-entry and GL posting bots that decide which transactions are ready, prepare and submit the entries, confirm they posted, prevent duplicates, and write status and errors back for staff to review.
+- **Production finance bots in UiPath:** journal-entry and GL posting bots that decide which transactions are ready, prepare and submit the entries, confirm they posted, prevent duplicates, and write status and errors back for staff to review.
 - **Reconciliation workbook automation:** monthly bots that download source data, refresh Excel Power Query templates, keep staff notes when the data refreshes, manage support folders and hyperlinks, check the finished workbook, and publish a live copy plus dated snapshots.
 - **Document automation:** bots that read bank statements and payment PDFs (OCR and PDF extraction), then split, rename, file, and post them.
 - **AI document workflows:** an LLM pulls structured data out of invoices, deterministic rules check it, and anything that fails is sent to a person.
@@ -16,7 +16,7 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 ## Tech stack
 
-**Automation:** UiPath Studio · REFramework · UiPath Orchestrator · Unattended Robots · UiPath Test activities · OCR / PDF extraction · Excel & Power Query · n8n<br>
+**Automation:** UiPath Studio · REFramework · UiPath Orchestrator · Production robots · UiPath Test activities · OCR / PDF extraction · Excel & Power Query · n8n<br>
 **AI:** Google Gemini · LangGraph · LLM structured extraction with JSON schemas · human-in-the-loop review<br>
 **Code:** Python · JavaScript · Google Apps Script · React · Tailwind CSS · Flask · SQL (PostgreSQL / SQLite) · Git<br>
 **Finance systems:** Banner Finance · BlackLine · OnBase · SAP ERP · QuickBooks · Google Workspace APIs
@@ -26,7 +26,7 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 | Project | What it does | Built with |
 |---|---|---|
 | [**uipath-reframework-invoice-posting**](https://github.com/Chris1112220/uipath-reframework-invoice-posting) | UiPath REFramework bot (Dispatcher + Performer) that validates vendor invoices with a 3-way match, posts balanced AP journal entries, and handles business vs. system exceptions with queue retries. Config.xlsx-driven, 9 Studio test cases, all data fictional. | UiPath Studio, REFramework, Orchestrator queues, Excel |
-| [**uipath-ach-pdf-splitter**](https://github.com/Chris1112220/uipath-ach-pdf-splitter) | Unattended bot that splits combined bank ACH remittance PDFs into one file per payment (multi-page transactions kept together), names each by payer and amount, files it by fiscal period, and skips already-processed reports by SHA-256 hash. Sanitized rebuild of a production bot that saves **about $50K a year**; sample data is fictional. | UiPath Studio (C#), Orchestrator, PDF activities, Excel config |
+| [**uipath-ach-pdf-splitter**](https://github.com/Chris1112220/uipath-ach-pdf-splitter) | Production bot that splits combined bank ACH remittance PDFs into one file per payment (multi-page transactions kept together), names each by payer and amount, files it by fiscal period, and skips already-processed reports by SHA-256 hash. Sanitized rebuild of a production bot that saves **about $50K a year**; sample data is fictional. | UiPath Studio (C#), Orchestrator, PDF activities, Excel config |
 | [**email-triage-agent**](https://github.com/Chris1112220/email-triage-agent) | LangGraph + Gemini agent that reads Gmail, classifies each email, and drafts a reply when one is needed. A keyword-rule fallback kicks in if the models fail, and it never sends anything without a human. Evals improved from 60% to 100% after the category definitions were tightened. FastAPI endpoint, pytest tests, and GitHub Actions CI on every push. | LangGraph, Google Gemini, Gmail API, FastAPI, pytest, GitHub Actions |
 | [**invoice-extraction-n8n**](https://github.com/Chris1112220/invoice-extraction-n8n) | Accounts-payable intake for small firms. Drop a PDF invoice in Google Drive and an LLM extracts the fields, code reconciles the totals, a Google Sheet logs it, the file is renamed, and anything off is flagged *Needs Review* and emailed to a person. Fails over to backup models if one errors; passes 5/5 test invoices, including edge cases. | n8n, Google Gemini, Drive / Sheets / Gmail APIs, JavaScript, Python |
 | [**ChrisDev-Portfolio**](https://github.com/Chris1112220/ChrisDev-Portfolio) | My portfolio site, with every project kept in one data file and filterable by type ([live site](https://chris-dev-portfolio-one.vercel.app)). | React, React Router, Tailwind CSS, Vercel |
