@@ -2,26 +2,50 @@
 
 **RPA & AI Automation Developer in Philadelphia.**
 
-I'm an automation accountant at a large university who builds bots. I've put 10+ UiPath bots into production so a whole finance department can use them. Together they process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
+I'm an automation developer at a large university, where I built the automation program from the ground up. I've put 10+ UiPath bots into production so a whole finance department can use them. Together they process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
 
-🎯 **Open to:** UiPath / RPA Developer and Agentic Automation roles.
+🎯 **Open to:** RPA, AI automation, and AI engineering roles, remote or hybrid.
 
 ## What I build
 
 - **Production finance bots in UiPath:** journal-entry and GL posting bots that decide which transactions are ready, prepare and submit the entries, confirm they posted, prevent duplicates, and write status and errors back for staff to review.
 - **Reconciliation workbook automation:** monthly bots that download source data, refresh Excel Power Query templates, keep staff notes when the data refreshes, manage support folders and hyperlinks, check the finished workbook, and publish a live copy plus dated snapshots.
 - **Document automation:** bots that read bank statements and payment PDFs (OCR and PDF extraction), then split, rename, file, and post them.
+- **Microsoft 365 Copilot agent (in production):** handles unidentified cash using RAG over SharePoint knowledge sources. It finds who was contacted and checks the coding, then hands off to a UiPath bot that posts the journal entry.
 - **AI document workflows:** an LLM pulls structured data out of invoices, deterministic rules check it, and anything that fails is sent to a person.
 - **Tested, maintainable builds:** modular workflows, regression-test runners, global exception handlers, config-driven settings, and run logging.
 
 ## Tech stack
 
-**Automation:** UiPath Studio · REFramework · UiPath Orchestrator · Production robots · UiPath Test activities · OCR / PDF extraction · Excel & Power Query · n8n<br>
-**AI:** Google Gemini · LangGraph · LLM structured extraction with JSON schemas · human-in-the-loop review<br>
+**Automation:** UiPath Studio · REFramework · UiPath Orchestrator · Production robots · UiPath Test activities · OCR / PDF extraction · Excel & Power Query · n8n · Microsoft 365 Copilot · Power Platform<br>
+**AI:** Google Gemini · LangGraph · LLM structured extraction with JSON schemas · human-in-the-loop review · RAG (Copilot knowledge sources over SharePoint) · multi-agent handoff<br>
 **Code:** Python · JavaScript · Google Apps Script · React · Tailwind CSS · Flask · SQL (PostgreSQL / SQLite) · Git<br>
 **Finance systems:** Banner Finance · BlackLine · OnBase · SAP ERP · QuickBooks · Google Workspace APIs
 
 ## Featured projects
+
+### ⭐ Unidentified Cash Agent (in production)
+
+**A Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, driven by UiPath bots at a large university.** It researches unidentified cash items before a journal entry is posted, and a person approves everything the AI fills in.
+
+- **Two agents, one job each:** the Outreach Advisor reads the emails already sent about an item and suggests who to contact next. The Coding Reader returns the fund, org and account only when they are written in the support documents.
+- **UiPath runs the workflow:** the bots ask the agents, check the fixed answer format, fill only empty worksheet cells, and save Outlook drafts. They never send an email.
+- **Human approval gate:** AI-filled rows wait until a person marks them approved and adds initials. Only then does the daily bot post the journal entry.
+- **Answers come from the files:** names and contacts are copied from saved emails or the contacts workbook, never made up, and coding is returned with the file and quoted words.
+
+**Built with:** UiPath · Microsoft 365 Copilot agent · RAG (Copilot knowledge sources over SharePoint) · SharePoint · Outlook · Excel · Human-in-the-loop approval
+
+<p align="center">
+  <img src="assets/unidentified-cash-flow.png" alt="Flow diagram: a transaction, its SharePoint folders, the Microsoft 365 Copilot agent with RAG over SharePoint knowledge sources, the outreach and coding check, the human approval gate, and UiPath posting the journal entry." width="100%">
+</p>
+<p align="center">
+  <img src="assets/unidentified-cash-workbook.png" alt="Mock worksheet labeled sample data, with one row per open transaction, suggested contacts, coding, and approval columns. AI-filled rows wait for a person to approve them." width="100%">
+</p>
+<p align="center"><sub>Rebuilt mockup with made-up data. The real worksheet stays private.</sub></p>
+
+📄 **[Read the full case study](https://chris-dev-portfolio-one.vercel.app/projects/unidentified-cash-agent)**
+
+#### More projects
 
 | Project | What it does | Built with |
 |---|---|---|
@@ -36,6 +60,8 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 - **2,000+ hours (about $100K)/year saved:** 10+ UiPath bots combined, processing 12,000+ journal entries a year
 - **About $50K/year saved:** ACH PDF splitter ([sanitized code](https://github.com/Chris1112220/uipath-ach-pdf-splitter))
+- **20 citizen-built automations across four departments**
+- **A monthly period roll forward cut from 45 minutes to under 5**
 
 *My work bots run on private systems, so their code isn't public. The ACH splitter is published as a sanitized rebuild with fictional data.*
 
@@ -52,7 +78,7 @@ I'm an automation accountant at a large university who builds bots. I've put 10+
 
 - **UiPath Agentic:** agentic automation and AI agents in UiPath
 - **ADP:** payroll and HR data automation
-- **Power Automate:** Microsoft flow automation
+- **UiPath Associate certification:** pursuing
 
 ## Connect
 
