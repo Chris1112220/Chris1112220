@@ -31,6 +31,7 @@ I'm an automation developer at a large university, where I built the automation 
 - **Two agents, one job each:** the Outreach Advisor reads the emails already sent about an item and suggests who to contact next. The Coding Reader returns the fund, org and account only when they are written in the support documents.
 - **UiPath runs the workflow:** the bots ask the agents, check the fixed answer format, fill only empty worksheet cells, and save Outlook drafts. They never send an email.
 - **Human approval gate:** AI-filled rows wait until a person marks them approved and adds initials. Only then does the daily bot post the journal entry.
+- **Result:** within six months, unidentified cash at a large university dropped from about $1.5 million to about $1 million, a $500K drop.
 - **Answers come from the files:** names and contacts are copied from saved emails or the contacts workbook, never made up, and coding is returned with the file and quoted words.
 
 **Built with:** UiPath · Microsoft 365 Copilot agent · RAG (Copilot knowledge sources over SharePoint) · SharePoint · Outlook · Excel · Human-in-the-loop approval
@@ -60,7 +61,7 @@ I'm an automation developer at a large university, where I built the automation 
 
 - **2,000+ hours (about $100K)/year saved:** 10+ UiPath bots combined, processing 12,000+ journal entries a year
 - **About $50K/year saved:** ACH PDF splitter ([sanitized code](https://github.com/Chris1112220/uipath-ach-pdf-splitter))
-- **20 citizen-built automations across four departments**
+- **Trains a large university's citizen developers**, who build their own automations
 - **A monthly period roll forward cut from 45 minutes to under 5**
 
 *My work bots run on private systems, so their code isn't public. The ACH splitter is published as a sanitized rebuild with fictional data.*
