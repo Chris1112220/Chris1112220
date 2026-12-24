@@ -2,7 +2,7 @@
 
 **RPA & AI Automation Developer in Philadelphia.**
 
-I'm an automation developer at a large university, where I built the automation program from the ground up. I've put 10+ UiPath bots into production so a whole finance department can use them. Together they process 12,000+ journal entries a year and save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
+I'm an automation developer at a large university, where I built the automation program from the ground up. I've put 10+ UiPath bots into production so a whole finance department can use them. Together they save 2,000+ hours (about $100K) a year. The ACH PDF splitter alone saves about $50K a year. I design every automation the way an accountant would: the robot or AI does the work, and code checks the numbers before anything reaches the books.
 
 🎯 **Open to:** RPA, AI automation, and AI engineering roles, remote or hybrid.
 
@@ -59,7 +59,7 @@ I'm an automation developer at a large university, where I built the automation 
 
 ## Impact (production UiPath bots)
 
-- **2,000+ hours (about $100K)/year saved:** 10+ UiPath bots combined, processing 12,000+ journal entries a year
+- **2,000+ hours (about $100K)/year saved:** 10+ UiPath bots combined in production
 - **About $50K/year saved:** ACH PDF splitter ([sanitized code](https://github.com/Chris1112220/uipath-ach-pdf-splitter))
 - **Trains a large university's citizen developers**, who build their own automations
 - **A monthly period roll forward cut from 45 minutes to under 5**
