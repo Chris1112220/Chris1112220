@@ -6,6 +6,8 @@ I'm an automation developer at a large university, where I built the automation 
 
 🎯 **Open to:** RPA, AI automation, and AI engineering roles, remote or hybrid.
 
+See my [portfolio site](https://chris-dev-portfolio-one.vercel.app) for full case studies.
+
 ## What I build
 
 - **Production finance bots in UiPath:** journal-entry and GL posting bots that decide which transactions are ready, prepare and submit the entries, confirm they posted, prevent duplicates, and write status and errors back for staff to review.
@@ -20,7 +22,7 @@ I'm an automation developer at a large university, where I built the automation 
 **Automation:** UiPath Studio · REFramework · UiPath Orchestrator · Production robots · UiPath Test activities · OCR / PDF extraction · Excel & Power Query · n8n · Microsoft 365 Copilot · Power Platform<br>
 **AI:** Google Gemini · LangGraph · LLM structured extraction with JSON schemas · human-in-the-loop review · RAG (Copilot knowledge sources over SharePoint) · multi-agent handoff<br>
 **Code:** Python · JavaScript · Google Apps Script · React · Tailwind CSS · Flask · SQL (PostgreSQL / SQLite) · Git<br>
-**Finance systems:** Banner Finance · BlackLine · OnBase · SAP ERP · QuickBooks · Google Workspace APIs
+**Finance systems:** Banner Finance · BlackLine · OnBase · SAP Ariba · SAP ERP · QuickBooks · Google Workspace APIs
 
 ## Featured projects
 
